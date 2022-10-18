@@ -1,3 +1,4 @@
 Migrate domains
 
-What should the dev domain be now?
+climatewarrior.dev - new prod 
+druidcloud.dev - just keep dev on druid cloud
