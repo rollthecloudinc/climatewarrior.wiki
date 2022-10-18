@@ -7,3 +7,4 @@ Domains
 
 * hedge.climatewarrior.dev
 * shapeshifter.climatewarrior.dev
+* druid.climatewarrior.dev
