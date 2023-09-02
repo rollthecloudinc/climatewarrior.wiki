@@ -36,10 +36,61 @@ ClimateWarrior allows you to export and publish your logged carbon metrics. This
 
 ## Installation
  
-To get started with ClimateWarrior, follow these easy steps:
+### Initiate Transactional Emails
 
-1. Install the GitHub app to your repository.
-1. Once installed, you'll receive an API key. Use this API key to interact with the REST API.
+We use AWS Simple Email Service (SES) for transactional emails. As our account is in sandbox mode, it requires us to manually verify email addresses for the recipients of the emails. Before you start with the installation, please email [hi@rollthecloud.com](mailto:hi@rollthecloud.com) with your primary email address associated with your GitHub account so we can add you to the verified list. Once done, we will notify you that your email address is ready to receive transactional emails.
+
+### Create New Repository
+
+Next, you'll need to create a new repository. We have a specific template for this to ensure consistency and ease of use. Visit [this link](https://oai.azure.com/portal/15de48fc89c64b0eaed5282bdfe2c9a8/URL) to create a new repository using the provided template. This will guide you through the process and ensure that the repository is set up correctly.
+
+### Install Climate Warrior GitHub App
+
+Now it's time to install the Climate Warrior GitHub App. Visit the [Climate Warrior GitHub App installation page](https://oai.azure.com/portal/15de48fc89c64b0eaed5282bdfe2c9a8/URL) and click the 'Install App' button. You'll be redirected to GitHub to authorize the app and complete the installation. This step links the Climate Warrior app with your GitHub account, allowing it to interact with your repositories.
+
+### Complete Installation
+
+After a successful installation, you will be provided with user info and a new user ID. These are important credentials, so make sure to save them in a secure location. You will need them for future interactions with the Climate Warrior app.
+
+### Check Your Email
+
+Following the installation, you'll receive an email from [sso@druidcloud.io](mailto:sso@druidcloud.io) with the subject line "Greetings, [Your Username]". This email will contain a temporary password that you will use to log in to the Climate Warrior app for the first time.
+
+### Visit the URL
+
+With your temporary password in hand, visit [this URL](https://oai.azure.com/portal/15de48fc89c64b0eaed5282bdfe2c9a8/URL). Click the menu icon in the top left corner of the page to reveal a login button.
+
+### Login to Climate Warrior App
+
+Click the login button and enter your GitHub username and the temporary password you received via email. This will log you into the Climate Warrior app.
+
+### Reset Password
+
+After logging in with the temporary password, you'll be prompted to reset your password. Follow the instructions on the screen. You will be asked to check your email for a verification code. Use this code to reset your password to something more secure and memorable.
+
+### Install GitHub App
+
+Return to the [Climate Warrior GitHub App page](https://oai.azure.com/portal/15de48fc89c64b0eaed5282bdfe2c9a8/URL) and click 'Install'. During this step, you'll need to configure the app's access permissions. You can choose to allow the app to write to all repositories under your account or only to specific ones.
+
+### Test HEDGE
+
+To ensure the installation was successful, we recommend testing HEDGE by using [Insomnia](https://oai.azure.com/portal/15de48fc89c64b0eaed5282bdfe2c9a8/URL). Insomnia is a free and open-source tool that makes it easy to test HTTP/REST-based APIs.
+
+### Obtain id_token
+
+Log in to the Climate Warrior app again to obtain an id_token. You can copy this token from the browser's developer tools (usually accessed by pressing F12).
+
+### Create a New POST Request
+
+After installing Insomnia, create a new POST request using the id_token you obtained. In the URL for the request, replace {user} and {repo} with your GitHub username and the name of the repository you granted the Climate Warrior GitHub app access to.
+
+### Set Up the Repo as a GitHub Pages Website
+
+Now, set up the repository as a GitHub Pages website. Go to the settings of the repository, and under the 'GitHub Pages' section, select 'master' for the 'Branch' and click 'Save'.
+
+### Verify the Website
+
+After saving the changes, refresh the page after a minute. A banner at the top should display the URL
 
 ## Usage
  
