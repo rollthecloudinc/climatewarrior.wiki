@@ -6,19 +6,33 @@ Our focus on green software means we're committed to reducing the energy consump
 
 ## Features
  
-* Eco-Friendly Data Storage: Utilize GitHub as your database, saving costs and harnessing the power of Git's version control, all while minimizing your carbon footprint.
+### Eco-Friendly Data Storage
 
-* Climate-Aware Distribution: Our REST API is spread across multiple low-carbon geographies, ensuring your data storage is as green as possible.
+ClimateWarrior transforms GitHub repositories into an eco-friendly database. This approach allows you to leverage the existing infrastructure of GitHub, saving costs and energy. Plus, you get the added advantage of Git's robust version control system, which provides automatic versioning for your data. By using GitHub as your database, you're not only taking advantage of a free platform but also minimizing your carbon footprint.
 
-* JSON Support: Currently, in Alpha stage, we support JSON with plans to include images, videos, PDFs, and more in the future.
+### Climate-Aware Distribution
 
-* Automatic Versioning: Leverage Git's powerful version control feature to keep track of your data changes.
+Our REST API is spread across multiple geographies that have a low carbon footprint. This means that your data storage is distributed in a way that is as green as possible. It's a bit like choosing to use renewable energy for your home - you're still getting the power you need, but in a way that is much kinder to the planet.
 
-* Edge Proxies: Your API requests are handled by an edge proxy close to you, delegating compute to the data center within the geography with the lowest electricity grid carbon intensity.
+### JSON Support
 
-* Software Carbon Intensity (SCI) Tracking: Monitor your carbon footprint with each API request. The amount of carbon produced by every request is logged in AWS Opensearch and can be queried or viewed on a user-friendly dashboard.
+In its current Alpha stage, ClimateWarrior supports JSON, a lightweight data-interchange format that is easy for humans to read and write and easy for machines to parse and generate. This means that you can store your data in a format that is universally understood and widely used. As we continue to develop and improve ClimateWarrior, we plan to extend our support to other media types, including images, videos, PDFs, and more.
 
-* Carbon Metrics Export: Share your green initiatives with stakeholders or utilize it as a marketing tool by exporting and publishing your logged carbon metrics.
+### Automatic Versioning
+
+One of the key features of ClimateWarrior is the use of Git's powerful version control feature. This allows you to keep track of the changes made to your data over time. By maintaining a historical record of your data, you can revert back to a previous version if needed, compare changes over time, and have a clear audit trail of data modifications.
+
+### Edge Proxies
+
+ClimateWarrior uses edge proxies to handle your API requests. These proxies are located near you, which reduces latency and improves performance. Plus, they delegate compute to the data center within the geography with the lowest electricity grid carbon intensity, making the process more energy-efficient.
+
+### Software Carbon Intensity (SCI) Tracking
+
+ClimateWarrior helps you monitor your carbon footprint with each API request. The amount of carbon produced by every request is logged in AWS Opensearch and can be queried or viewed on a user-friendly dashboard. By tracking your Software Carbon Intensity (SCI), you can gain valuable insights into the environmental impact of your software and look for ways to reduce it.
+
+### Carbon Metrics Export
+
+ClimateWarrior allows you to export and publish your logged carbon metrics. This feature gives you the opportunity to share your green initiatives with stakeholders, investors, customers, and the wider community. It also serves as a valuable marketing tool, demonstrating your commitment to sustainability and eco-friendly practices.
 
 ## Installation
  
