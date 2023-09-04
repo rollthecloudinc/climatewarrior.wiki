@@ -153,11 +153,11 @@ The response would look like this:
  
 Below are some practical scenarios showcasing how the Climate Warrior App can be utilized in different projects:
 
-### Listing a New Home on Classifieds-UI.com
+### Listing a New Home on Astral.eco
  
-> Classifieds UI is a sustainable e-commerce platform that serves as a free marketplace for a wide array of goods, services, and products. It's an ideal platform for entrepreneurs aiming to contribute to planetary growth.
+> Astral is a sustainable e-commerce platform that serves as a free marketplace for a wide array of goods, services, and products. It's an ideal platform for entrepreneurs aiming to contribute to planetary growth.
 
-Scenario: You want to add a new home listing to the real estate section of Classifieds UI using the Climate Warrior App.
+Scenario: You want to add a new home listing to the real estate section of Astral using the Climate Warrior App.
 
 Here's an example of a JSON request for creating a new home listing:
 
