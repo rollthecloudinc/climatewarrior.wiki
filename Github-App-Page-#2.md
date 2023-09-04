@@ -274,6 +274,91 @@ In this JSON request, post contains the userId, title, content, tags, and attach
 Scenario: You're planning to create a web page for an existing site on Climate Aware using the Climate Warrior App.
 You can consult the relevant request snippet and screen capture from Insomnia for comprehensive instructions.
 
+Here's an example of a JSON request for creating a new web page using the ClimateAware, low code page builder.
+
+```json
+{  
+    "contexts": [],  
+    "cssFile": "",  
+    "derivativeId": "",  
+    "displayType": "page",  
+    "entityPermissions": {  
+        "deleteUserIds": [  
+            "163035ae-b39b-4580-989c-169ffa05e110"  
+        ],  
+        "readUserIds": [  
+            "*"  
+        ],  
+        "writeUserIds": [  
+            "163035ae-b39b-4580-989c-169ffa05e110"  
+        ]  
+    },  
+    "gridItems": [],  
+    "id": "f4c36261-0886-4a6a-8883-7ccf530da319",  
+    "layoutSetting": {  
+        "settings": []  
+    },  
+    "layoutType": "gridless",  
+    "name": "index",  
+    "panels": [  
+        {  
+            "columnSetting": {  
+                "settings": []  
+            },  
+            "label": "",  
+            "name": "",  
+            "panes": [  
+                {  
+                    "contentPlugin": "snippet",  
+                    "label": "made_up_label",  
+                    "linkedPageId": "",  
+                    "locked": false,  
+                    "name": "made_up_name",  
+                    "rule": {  
+                        "condition": "",  
+                        "field": "",  
+                        "operator": "",  
+                        "rules": [],  
+                        "value": ""  
+                    },  
+                    "settings": [  
+                        {  
+                            "attributes": [],  
+                            "computedValue": "This is a made-up sentence for demonstration purposes.",  
+                            "displayName": "Made-up Attribute",  
+                            "floatValue": 0,  
+                            "intValue": 0,  
+                            "name": "made_up_attribute",  
+                            "type": 1,  
+                            "value": "This is a made-up sentence for demonstration purposes."  
+                        }  
+                    ]  
+                }  
+            ]  
+        }  
+    ],  
+    "path": "/index",  
+    "persistence": {  
+        "dataduct": {  
+            "plugin": "",  
+            "settings": []  
+        }  
+    },  
+    "rowSettings": [  
+        {  
+            "settings": []  
+        }  
+    ],  
+    "site": "astral",  
+    "title": "Index",  
+    "userId": "163035ae-b39b-4580-989c-169ffa05e110"  
+}
+```
+
+This JSON data represents the configuration of a webpage named 'index' for the site 'astral'. It contains information about the user permissions, layout settings, and the path for the webpage. The webpage is structured with a 'gridless' layout type and has a single panel. This panel contains a single pane element labeled as 'made_up_label' and named as 'made_up_name', which is of the content plugin type 'snippet'. This pane has a rule and settings associated with it. The settings include a made-up attribute with the value "This is a made-up sentence for demonstration purposes.".
+
+The JSON also includes information about the persistence plugin used and the unique ID of the user who has permissions to modify the webpage.
+
 ## How it works
  
 ClimateWarrior transforms your GitHub repository into a green, climate-aware database. The REST API enables you to perform CRUD operations directly onto your repository, with all changes tracked by Git's versioning system. Each request is handled by an edge proxy near you, which delegates compute to the data center with the lowest electricity grid carbon intensity—significantly reducing your software's carbon footprint.
