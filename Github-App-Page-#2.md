@@ -114,20 +114,66 @@ Now, set up the repository as a GitHub Pages website. Go to the settings of the 
 
 After saving the changes, refresh the page after a minute. A banner at the top should display the URL
 
-## Usage
+## User Guide
  
-Access your data using the REST API. For instance, to create a new JSON file:
+### Development Environment Access
+ 
+You can access our development environment at this URL: https://proxy.climateaware-dev.eco/.
 
-```
-POST /repos/:owner/:repo/contents/:path
-{  
-"message": "my new file",  
-"content": "base64_encoded_content",  
-"branch": "name_of_your_branch"  
-}  
+### AWS and Azure Locations
+
+We have data centers in various locations to support your data storage needs. Here are the regions along with their respective URLs and mapping details:
+
+AWS
+
+| Location  | Domain | Mapping |
+| ------------- | ------------- | ----------- |
+| Montreal | https://ca-central-1.climateaware.eco | canadacentral |
+| Ashburn VA  | https://us-east-1.climateaware.eco  | eastus |
+| San Fransisco  | https://us-west-1.climateaware.eco | westus |
+| Dublin  | https://eu-west-1.climateaware.eco | ukwest |
+| London  | https://eu-west-2.climateaware.eco | uknorth |
+| Frankfurt | https://eu-central-1.climateaware.eco | germanywestcentral |
+| Stockholm | https://eu-north-1.climateaware.eco | northeurope/swedencentral |
+
+Azure
+
+| Location  | Domain | Mapping |
+| ------------- | ------------- | ----------- |
+| Norway East | https://norway.climateaware.eco | norwayeast |
+
+### How to Use the JSON API
+ 
+Our JSON API lets you store JSON data in the most energy-efficient manner. Here's how you can access it:
+
+| Method | URL |
+| ------------- | ------------- |
+| GET  | https://proxy.climateaware.eco/db/owner/repo/shapeshifter/path/id  |
+| PUT  | https://proxy.climateaware.eco/db/owner/repo/shapeshifter/path/id  |
+| POST  | https://proxy.climateaware.eco/db/owner/repo/shapeshifter/path/id  |
+
+When creating a POST request, your JSON body should contain any valid JSON with an 'id' property. This 'id' is used to distinguish unique JSON documents within the provided path. It's important to ensure that the 'id' in the parameter matches the 'id' inside the JSON document body.
+
+Here's an example of how your JSON document should look:
+
+```javascript
+{
+  "id": "6f39a72a-6af3-4348-9158-7f111a6d0352"
+  "title": "My first document"
+}
 ```
 
-For more examples and detailed API documentation, please refer to our [API Docs](https://oai.azure.com/portal/15de48fc89c64b0eaed5282bdfe2c9a8/URL).
+Please note that JSON Documents committed via the shapeshifter API will automatically include the user id of the authenticated user that initiated the change.
+
+The response would look like this:
+
+```javascript
+{
+  "id": "6f39a72a-6af3-4348-9158-7f111a6d0352"
+  "title": "My first document",
+  "userId": "cc149bd7-83ef-47c5-a397-eb0eb0068e0d"
+}
+```
 
 ## How it works
  
