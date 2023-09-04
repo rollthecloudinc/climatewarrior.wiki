@@ -192,18 +192,18 @@ This JSON request includes listing with property details and seller information.
 
 > Please refer to the associated request snippet and screen capture from Insomnia for step-by-step instructions.
 
-### Posting on the Public Forum of Zingurus.com
+### Posting on the Public Forum of Zing.eco
  
-> Zingurus is a dynamic platform on the sustainable web, offering a limitless exchange of media, ideas, and commentary. It's a space for unrestricted creative expression, free from the constraints of censorship.
+> Zing is a dynamic platform on the sustainable web, offering a limitless exchange of media, ideas, and commentary. It's a space for unrestricted creative expression, free from the constraints of censorship.
 
-Scenario: You're interested in posting a new message on Zingurus's public forum using the Climate Warrior App.
+Scenario: You're interested in posting a new message on the Zing public forum using the Climate Warrior App.
 Detailed instructions can be found in the corresponding request snippet and screen capture from Insomnia.
 
-### Creating a Demo Page on ClimateAware.eco
+### Creating a Web Page on ClimateAware.eco
  
-> Sustainable Cloud is an advanced cloud environment designed for creating and distributing sustainable, low-energy web experiences. It provides an optimized platform for rapid green website development, reaching audiences worldwide.
+> ClimateAware is an advanced cloud environment designed for creating and distributing sustainable, low-energy web experiences. It provides an optimized platform for rapid green website development, reaching audiences worldwide.
 
-Scenario: You're planning to create a new demo page on Sustainable Cloud using the Climate Warrior App.
+Scenario: You're planning to create a web page for an existing site on Climate Aware using the Climate Warrior App.
 You can consult the relevant request snippet and screen capture from Insomnia for comprehensive instructions.
 
 ## How it works
