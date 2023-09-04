@@ -355,9 +355,9 @@ Here's an example of a JSON request for creating a new web page using the Climat
 }
 ```
 
-This JSON data represents the configuration of a webpage named 'index' for the site 'astral'. It contains information about the user permissions, layout settings, and the path for the webpage. The webpage is structured with a 'gridless' layout type and has a single panel. This panel contains a single pane element labeled as 'made_up_label' and named as 'made_up_name', which is of the content plugin type 'snippet'. This pane has a rule and settings associated with it. The settings include a made-up attribute with the value "This is a made-up sentence for demonstration purposes.".
+This JSON data represents the configuration of a webpage named 'index' for the site 'astral'. It contains information about the user permissions, layout settings, and the path for the webpage. The webpage is structured with a 'gridless' layout type and has a single panel. This panel contains a single pane element labeled as 'made_up_label' and named as 'made_up_name', which is of the content plugin type 'snippet'. This pane has a rule and settings associated with it. The settings include a made-up attribute with the value "This is a made-up sentence for demonstration purposes.". The JSON also includes information about the persistence plugin used and the unique ID of the user who has permissions to modify the webpage.
 
-The JSON also includes information about the persistence plugin used and the unique ID of the user who has permissions to modify the webpage.
+> Please refer to the associated request snippet and screen capture from Insomnia for step-by-step instructions.
 
 ## How it works
  
