@@ -115,32 +115,6 @@ Now, set up the repository as a GitHub Pages website. Go to the settings of the 
 After saving the changes, refresh the page after a minute. A banner at the top should display the URL
 
 ## User Guide
- 
-### Development Environment Access
- 
-You can access our development environment at this URL: https://proxy.climateaware-dev.eco/.
-
-### AWS and Azure Locations
-
-We have data centers in various locations to support your data storage needs. Here are the regions along with their respective URLs and mapping details:
-
-AWS
-
-| Location  | Domain | Mapping |
-| ------------- | ------------- | ----------- |
-| Montreal | https://ca-central-1.climateaware.eco | canadacentral |
-| Ashburn VA  | https://us-east-1.climateaware.eco  | eastus |
-| San Fransisco  | https://us-west-1.climateaware.eco | westus |
-| Dublin  | https://eu-west-1.climateaware.eco | ukwest |
-| London  | https://eu-west-2.climateaware.eco | uknorth |
-| Frankfurt | https://eu-central-1.climateaware.eco | germanywestcentral |
-| Stockholm | https://eu-north-1.climateaware.eco | northeurope/swedencentral |
-
-Azure
-
-| Location  | Domain | Mapping |
-| ------------- | ------------- | ----------- |
-| Norway East | https://norway.climateaware.eco | norwayeast |
 
 ### How to Use the JSON API
  
