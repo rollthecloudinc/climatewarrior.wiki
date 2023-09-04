@@ -1,3 +1,5 @@
+![climatewarrior_banner_v1](https://github.com/rollthecloudinc/climatewarrior/assets/73197190/adcb7b46-3102-4bb9-8482-bec0aff1e8b3)
+
 ## Summary
 
 Welcome to ClimateWarrior, an innovative, eco-conscious GitHub App that's currently in Alpha stage. ClimateWarrior isn't just a data storage solution. It's part of the global movement towards green software—software designed, developed, used, and disposed of with minimal environmental impact. ClimateWarrior enables you to use GitHub as a free database with automatic versioning and carbon tracking, helping you contribute to the fight against climate change.
