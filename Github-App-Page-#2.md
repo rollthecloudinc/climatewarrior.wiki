@@ -4,7 +4,7 @@ Welcome to ClimateWarrior, an innovative, eco-conscious GitHub App that's curren
 
 Our focus on green software means we're committed to reducing the energy consumption of software, minimizing the resources needed to run software, and promoting reusability and recyclability in software design and development. We also track your Software Carbon Intensity (SCI)—the amount of carbon dioxide equivalent (CO2e) emissions produced per unit of software service provided. This helps you understand your software's environmental impact and provides a benchmark for improvement.
 
-## Features
+## Current Features
  
 ### Eco-Friendly Data Storage
 
@@ -33,6 +33,28 @@ ClimateWarrior helps you monitor your carbon footprint with each API request. Th
 ### Carbon Metrics Export
 
 ClimateWarrior allows you to export and publish your logged carbon metrics. This feature gives you the opportunity to share your green initiatives with stakeholders, investors, customers, and the wider community. It also serves as a valuable marketing tool, demonstrating your commitment to sustainability and eco-friendly practices.
+
+## Future Features
+
+### Data Validation
+ 
+In our upcoming updates, we aim to empower repository owners with the ability to use JSON schema files for data validation before committing. If an entity fails to meet the validation criteria, it will not be committed, and an error message will be generated instead.
+
+### Enhanced Search Capabilities
+ 
+We're working on making JSON documents searchable using the Open Search API and dashboards. Installers of the Climate Warrior App will gain access to both Open Search API and their personalized dashboards. Further, we're developing customizable index schemas, allowing users to define the schema documents for data indexing.
+
+### Interactive Documentation
+ 
+Our roadmap includes the introduction of interactive Swagger documentation for each organization's database. This feature will streamline the user experience by providing dynamic and user-friendly access to database documentation.
+
+### Real-Time Notifications
+ 
+We're developing a system where clients can subscribe to various push notifications during the data saving process. This proactive approach will keep users informed about the progress and status of their data operations.
+
+### Customizable Webhooks
+ 
+To give developers greater control over their data, we plan to allow the modification of incoming and outgoing data using customizable webhooks. This feature will also enable developers to implement their own validation strategy when the provided JSON Schema doesn't meet their specific needs.
 
 ## Installation
  
