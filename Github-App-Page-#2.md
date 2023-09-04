@@ -158,7 +158,39 @@ Below are some practical scenarios showcasing how the Climate Warrior App can be
 > Classifieds UI is a sustainable e-commerce platform that serves as a free marketplace for a wide array of goods, services, and products. It's an ideal platform for entrepreneurs aiming to contribute to planetary growth.
 
 Scenario: You want to add a new home listing to the real estate section of Classifieds UI using the Climate Warrior App.
-For step-by-step instructions, please refer to the associated request snippet and screen capture from Insomnia.
+
+Here's an example of a JSON request for creating a new home listing:
+
+```json
+ {  
+  "listing": {  
+    "property": {  
+      "area": "Downtown, NY",  
+      "bedrooms": 3,  
+      "bathrooms": 2,  
+      "propertyType": "Apartment",  
+      "yearBuilt": 2015,  
+      "squareFeet": 1500,  
+      "price": 500000  
+    },  
+    "seller": {  
+      "sellerId": "seller456",  
+      "name": "John Doe",  
+      "contact": "john@example.com"  
+    },  
+    "listingStatus": "Available",  
+    "description": "A luxurious 3 BHK apartment located in the heart of the city, equipped with modern amenities. Great view of the downtown skyline.",  
+    "photos": [  
+      "image1_url",  
+      "image2_url"  
+    ]  
+  }  
+}  
+```
+
+This JSON request includes listing with property details and seller information. property provides information such as the area, number of bedrooms and bathrooms, property type, year built, square footage, and price. seller details include the seller's ID, name, and contact information. listingStatus indicates the current status of the listing, and description provides a brief overview of the property. photos is an array that includes URLs to images of the property.
+
+> Please refer to the associated request snippet and screen capture from Insomnia for step-by-step instructions.
 
 ### Posting on the Public Forum of Zingurus.com
  
