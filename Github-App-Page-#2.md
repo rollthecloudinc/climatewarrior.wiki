@@ -197,7 +197,75 @@ This JSON request includes listing with property details and seller information.
 > Zing is a dynamic platform on the sustainable web, offering a limitless exchange of media, ideas, and commentary. It's a space for unrestricted creative expression, free from the constraints of censorship.
 
 Scenario: You're interested in posting a new message on the Zing public forum using the Climate Warrior App.
-Detailed instructions can be found in the corresponding request snippet and screen capture from Insomnia.
+
+Here's an example of a JSON request for creating a new post:
+
+```json
+{  
+  "post": {  
+    "id": "123e4567-e89b-12d3-a456-426614174000",  
+    "username": "JohnDoe",  
+    "content": "This is a discussion about the impact of climate change on our planet and what we can do to mitigate it. #ClimateChange #Environment #Sustainability",  
+    "media": [  
+      {  
+        "type": "image",  
+        "url": "attachment1_url"  
+      },  
+      {  
+        "type": "video",  
+        "url": "attachment2_url"  
+      }  
+    ],  
+    "location": "New York, NY",  
+    "language": "en",  
+    "hashtags": [  
+      {  
+        "id": "1b671a64-40d5-491e-99b0-da01ff1f3341",  
+        "text": "ClimateChange"  
+      },  
+      {  
+        "id": "6ecd8c99-4036-403d-bf84-cf571e9126d9",  
+        "text": "Environment"  
+      },  
+      {  
+        "id": "7e7172a8-b2b8-44a0-a613-466d2d26fd2d",  
+        "text": "Sustainability"  
+      }  
+    ],  
+    "mentions": [  
+      {  
+        "id": "eb1b5b1e-b37b-4174-a8b8-1e9ea1a1d74f",  
+        "username": "JaneDoe",  
+        "date": "2022-09-13T14:30:00Z"  
+      },  
+      {  
+        "id": "fa7b1b2e-c37c-4175-a9b9-2e9ea2a2d75f",  
+        "username": "BobSmith",  
+        "date": "2022-09-13T14:35:00Z"  
+      }  
+    ],  
+    "replyTo": [  
+      {  
+        "id": "cb2b3b2d-d37d-4176-a8b8-3e9ea3a3d76f",  
+        "username": "AliceJohnson",  
+        "date": "2022-09-13T14:28:00Z"  
+      }  
+    ],  
+    "scheduled": false,  
+    "scheduledAt": null,  
+    "reviewStatus": {  
+      "state": "reviewed",  
+      "reviewedBy": "moderator123",  
+      "decision": "approved",  
+      "reason": null  
+    }  
+  }  
+}  
+```
+
+In this JSON request, post contains the userId, title, content, tags, and attachments. userId is the unique identifier for the user. title and content provide the title and body of the post respectively. tags is an array of tags relevant to the post. attachments is an array that includes URLs to any attachments for the post.
+
+> Please refer to the associated request snippet and screen capture from Insomnia for step-by-step instructions.
 
 ### Creating a Web Page on ClimateAware.eco
  
