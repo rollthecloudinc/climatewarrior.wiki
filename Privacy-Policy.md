@@ -31,4 +31,4 @@ By using this app, you signify your acceptance of this policy. If you do not agr
 
 ## Contact Us
 
-If you have any questions about this privacy policy, please contact us at: [Email Address].
+If you have any questions about this privacy policy, please contact us at: support@rollthecloud.com.
