@@ -88,7 +88,7 @@ Following the installation, you'll receive an email from sso@climateaware.eco wi
 
 ### Visit the URL
 
-With your temporary password in hand, visit [this URL](https://oai.azure.com/portal/15de48fc89c64b0eaed5282bdfe2c9a8/URL). Click the menu icon in the top left corner of the page to reveal a login button.
+With your temporary password in hand, visit [this URL](https://climatewarrior.eco). Click the menu icon in the top left corner of the page to reveal a login button.
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 11 39 01 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/1e50c6ee-bca0-44b7-a396-14b993337b8e">
 <img width="1440" alt="Screen Shot 2023-07-04 at 11 39 20 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/2a41902c-2da8-4cab-9fb4-dd089e545107">
