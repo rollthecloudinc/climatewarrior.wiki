@@ -58,6 +58,10 @@ We're developing a system where clients can subscribe to various push notificati
  
 To give developers greater control over their data, we plan to allow the modification of incoming and outgoing data using customizable webhooks. This feature will also enable developers to implement their own validation strategy when the provided JSON Schema doesn't meet their specific needs.
 
+### AI Integration
+
+In our pursuit of future enhancements, we plan to leverage the capabilities of the GPT-4 model, fine-tuning it with text content, contexts extracted from images and PDF documents, and JSON data. This model refinement is not just about enhancing filtering and search capabilities, it's about doing so sustainably. We use a Climate Aware, low-energy GPT-4 instance in this process, ensuring our advancements don't compromise our commitment to environmental responsibility. This sustainable approach reduces the energy consumption and carbon emissions associated with extensive data processing, aligning with our core mission of minimizing environmental impact while delivering powerful, efficient software solutions.
+
 ## Installation
  
 ### Initiate Transactional Emails
