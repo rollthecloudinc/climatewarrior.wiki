@@ -221,3 +221,67 @@ However, Okta is not designed to be a general-purpose database for storing arbit
 If you're looking to store data related to users (like user preferences, application settings, etc.), you can store a limited amount of this data in the user's profile in Okta using custom profile attributes. But again, this is not intended to replace a full-featured database system.
 
 Always ensure that any data stored within Okta, including in user profiles, complies with all relevant privacy and data protection regulations.
+
+-----
+
+Building Go code to WebAssembly using Bazel involves creating a new Bazel rule for Go to WebAssembly compilation. We can use the TinyGo compiler, which supports compilation to WebAssembly and WebAssembly System Interface (WASI).
+
+Here is an example of how you might set it up:
+
+First, install TinyGo.
+
+Create a new file in your project root directory. This file will define the new Bazel build rule. You might call it tinygo_wasm.bzl.
+
+In tinygo_wasm.bzl, define a new build rule that calls the tinygo compiler with the wasm and wasi target. It might look like this:
+
+```
+load("@io_bazel_rules_go//go:def.bzl", "GoLibrary", "GoSource", "GoCompile", "go_context_data", "GoArchive", "emit_library")
+
+def _tinygo_compile_impl(ctx):
+    srcs = [src for src in ctx.files.srcs]
+    out = ctx.outputs.out
+
+    args = ctx.actions.args()
+    args.add_all(["build", "-o", out.path, "-target=wasm", "-scheduler=none"], join_with=" ")
+
+    for src in srcs:
+        args.add(src.path)
+
+    ctx.actions.run(
+        inputs = srcs,
+        outputs = [out],
+        arguments = [args],
+        progress_message = "Compiling TinyGo to WASM",
+        executable = ctx.executable._tinygo_compiler,
+    )
+
+tinygo_compile = rule(
+    implementation = _tinygo_compile_impl,
+    attrs = {
+        "srcs": attr.label_list(allow_files = True),
+        "out": attr.output(),
+        "_tinygo_compiler": attr.label(
+            default = Label("//tools:tinygo"),
+            cfg = "host",
+            executable = True,
+            allow_files = True,
+        ),
+    },
+)
+```
+
+Modify your WORKSPACE file to include the tinygo compiler.
+
+Finally, in your BUILD.bazel files, you can use the new tinygo_compile rule to compile your Go sources to WASM. It might look like this:
+
+```
+load("//:tinygo_wasm.bzl", "tinygo_compile")
+
+tinygo_compile(
+    name = "hello",
+    srcs = ["hello.go"],
+    out = "hello.wasm",
+)
+```
+
+Please note that this is a general idea of how you might go about this. The actual implementation might be different depending on the specifics of the tinygo compiler and your project.
