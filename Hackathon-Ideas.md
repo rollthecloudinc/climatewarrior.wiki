@@ -76,3 +76,19 @@ OAuth 2.0 and OpenID Connect API: This API offers operations to manage authoriza
 In addition to these, Okta also provides Inline Hooks like the SAML and Token Inline Hook that allow you to integrate your own custom functionality into Okta process flows. This can provide additional insights into user behavior.
 
 Please note that some of these APIs and features may require specific Okta licenses or permissions
+
+------
+
+Okta's infrastructure is hosted on Amazon Web Services (AWS) and uses data centers in various regions around the world to ensure performance and compliance needs. The specific region used for a customer's tenant depends on the location of the organization when it was initially set up with Okta.
+
+As of the time of writing, Okta utilizes AWS data centers in the following geographic regions:
+
+United States (East and West regions)
+Canada (Central region)
+Europe (Ireland and Frankfurt regions)
+Asia Pacific (Sydney and Singapore regions)
+The Okta service is designed for high availability and durability, and the data is automatically replicated within the geographic region for redundancy.
+
+For independently deployed apps, users typically log in via an Okta subdomain (e.g., company.okta.com), which could be served from any of the above regions, depending on the company's preferences and regulations.
+
+Please note that Okta's practices may change over time, so it's always a good idea to check their latest documentation or contact their support for the most accurate information.
