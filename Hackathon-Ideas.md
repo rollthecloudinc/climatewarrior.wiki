@@ -29,3 +29,25 @@ Biometric Authentication: For mobile apps, biometric authentication methods like
 WebAuthn: This is a web standard for passwordless authentication that uses public key cryptography and can employ biometrics, mobile devices, or FIDO security keys for user verification.
 
 Implementing passwordless authentication would make the ClimateWarrior app more secure and user-friendly, and it would align perfectly with the app's goal of minimizing environmental impact (since password resets often involve sending emails, which contributes to carbon emissions).
+
+-----
+
+1. Passwordless Authentication using Okta FastPass:
+Okta FastPass is a passwordless authentication solution from Okta that supports multiple factors like biometrics, PIN, and pattern. The ClimateWarrior app can integrate Okta FastPass for a seamless and secure user experience.
+
+2. Integration with Okta Workflows:
+Okta Workflows can automate identity-centric processes, like user onboarding and offboarding. ClimateWarrior can integrate with Okta Workflows to automate user provisioning and de-provisioning using SCIM standards.
+
+3. AI-Powered Risk-Based Authentication with Okta:
+ClimateWarrior can leverage Okta's Risk-Based Authentication that uses machine learning to evaluate the risk level of user's login attempts and adapts authentication requirements accordingly. This helps in enhancing the security while keeping the user experience smooth.
+
+4. Integration with Okta Devices SDK:
+The Okta Devices SDK allows ClimateWarrior to offer passwordless authentication on mobile devices. It uses public-key cryptography to authenticate the user and device and can leverage built-in security features on the device like biometric authentication.
+
+5. AI-Powered Analysis and Reporting:
+The ClimateWarrior app can leverage AI to analyze the user activity and authentication data from Okta. This data can be used to generate insights on user behavior, security risks, and the environmental impact of the software operations.
+
+6. Integration with Okta Hooks:
+Okta Hooks allow you to integrate custom logic into Okta process flows. ClimateWarrior can use Okta Hooks to customize the authentication and authorization flows, like adding additional checks before a user is granted access to certain resources.
+
+By extending the ClimateWarrior app in these ways, it can meet all the requirements of the Okta-themed hackathon. It would successfully implement OIDC and SCIM standards, use AI in a clever way to enhance security and provide insights, and leverage the capabilities of Okta for user authentication and provisioning.
