@@ -211,3 +211,13 @@ serverless deploy
 This will deploy your Lambda function and add it as a Post Confirmation trigger to the specified Cognito User Pool.
 
 Note: Make sure you have your AWS credentials set up properly, otherwise, the Serverless Framework will not be able to deploy the function.
+
+-----
+
+Yes, Okta does have a storage system, but it's primarily for identity and access management data. This includes user profiles, group memberships, application assignments, and authentication and authorization policies. Okta's Universal Directory serves as a cloud-based user store to hold this information.
+
+However, Okta is not designed to be a general-purpose database for storing arbitrary data. Its primary function is to manage user identities and provide authentication and authorization services. If you need to store application data, you would typically use a separate database system alongside Okta.
+
+If you're looking to store data related to users (like user preferences, application settings, etc.), you can store a limited amount of this data in the user's profile in Okta using custom profile attributes. But again, this is not intended to replace a full-featured database system.
+
+Always ensure that any data stored within Okta, including in user profiles, complies with all relevant privacy and data protection regulations.
