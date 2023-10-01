@@ -51,3 +51,28 @@ The ClimateWarrior app can leverage AI to analyze the user activity and authenti
 Okta Hooks allow you to integrate custom logic into Okta process flows. ClimateWarrior can use Okta Hooks to customize the authentication and authorization flows, like adding additional checks before a user is granted access to certain resources.
 
 By extending the ClimateWarrior app in these ways, it can meet all the requirements of the Okta-themed hackathon. It would successfully implement OIDC and SCIM standards, use AI in a clever way to enhance security and provide insights, and leverage the capabilities of Okta for user authentication and provisioning.
+
+--------
+
+Okta provides various APIs that allow you to gather insights about user behavior. Here are some of them:
+
+System Log API: The System Log records system events related to your organization in order to provide an audit trail that you can use to understand platform activity and to diagnose problems. It provides insight into:
+
+Authentication attempts and outcomes
+MFA verification attempts and outcomes
+User activity (like user creation, modification, deactivation)
+App assignment and removal
+Policy changes
+Events API: This API gives you near real-time, read-only access to the system log. This API is useful if you want to generate reports, gather statistics, or monitor activity in your Okta organization.
+
+Users API: This API provides operations to manage users in your organization. You can use it to get the status of a user, list user's enrolled factors, get recent sign-in activity for a user, and more.
+
+Apps API: This API provides operations to manage applications and/or assignments to users or groups. It can be used to track which applications a user has access to.
+
+Sessions API: This API provides operations to create and manage user's sessions for accessing applications. It can provide insights into a user's active sessions.
+
+OAuth 2.0 and OpenID Connect API: This API offers operations to manage authorization servers, claims, policies, scopes, and more. It can be used to track which users have been granted access tokens and for which scopes.
+
+In addition to these, Okta also provides Inline Hooks like the SAML and Token Inline Hook that allow you to integrate your own custom functionality into Okta process flows. This can provide additional insights into user behavior.
+
+Please note that some of these APIs and features may require specific Okta licenses or permissions
