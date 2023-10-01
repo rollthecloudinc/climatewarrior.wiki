@@ -147,3 +147,67 @@ This function gets triggered whenever a new user is confirmed in Cognito. It tak
 Remember to deploy this Lambda function and add it as a trigger in the Post Confirmation trigger in the AWS Cognito User Pool. Also, ensure your Lambda function has the necessary permissions to interact with Okta.
 
 Please note this is a basic example and does not include error handling or any kind of input validation. You would need to add those in a real-world application.
+
+------
+
+To wire it up with the Serverless Framework, you need to define the AWS Lambda function and the trigger for it in the serverless.yml configuration file.
+
+First, install the Serverless Framework if you haven't already:
+
+npm install -g serverless
+Then, create a new Serverless service:
+
+serverless create --template aws-go-dep --path myservice
+Navigate to the service directory:
+
+cd myservice
+Now, replace the generated serverless.yml with the following:
+
+```yaml
+service: cognito-okta-hook
+
+provider:
+  name: aws
+  runtime: go1.x
+  stage: dev
+  region: us-east-1
+
+functions:
+  createUser:
+    handler: bin/createUser
+    events:
+      - cognitoUserPool:
+          pool: MyUserPool
+          trigger: PostConfirmation
+
+package:
+  exclude:
+    - ./**
+  include:
+    - ./bin/**
+
+custom:
+  # 'go1.x' runtime has issues with compiling individual packages
+  # therefore we're compiling whole project as one binary file
+  go:
+    buildFlags: '-ldflags="-s -w"'
+
+plugins:
+  - serverless-go-build
+```
+
+In this configuration, replace MyUserPool with the name of your Cognito User Pool.
+
+The createUser function is the Lambda function that gets triggered after a new user is confirmed in Cognito.
+
+Then put the Go code from the previous step in a file, for example handler.go, in the same directory.
+
+To deploy the service, first compile your Go code:
+
+GOOS=linux go build -o bin/createUser
+And then deploy with Serverless:
+
+serverless deploy
+This will deploy your Lambda function and add it as a Post Confirmation trigger to the specified Cognito User Pool.
+
+Note: Make sure you have your AWS credentials set up properly, otherwise, the Serverless Framework will not be able to deploy the function.
