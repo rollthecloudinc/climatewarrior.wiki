@@ -340,3 +340,13 @@ This function gets triggered whenever a new user is confirmed in Cognito. It tak
 Remember to deploy this Lambda function and add it as a trigger in the Post Confirmation trigger in the AWS Cognito User Pool. Also, ensure your Lambda function has the necessary permissions to interact with Okta.
 
 Please note this is a basic example and does not include error handling or any kind of input validation. You would need to add those in a real-world application.
+
+-----
+
+Okta Workforce Identity Cloud and Customer Identity Cloud are both products offered by Okta that cater to different needs and segments.
+
+Okta Workforce Identity Cloud: This is designed for managing employees' identities. It helps businesses secure their internal networks and systems by managing and securing employee identities and access. The platform includes features such as single sign-on, multi-factor authentication, lifecycle management, and identity governance. It aims to enhance productivity, security, and employee experience within the organization.
+
+Okta Customer Identity Cloud: This is designed for managing customer identities. It allows businesses to build secure and seamless digital experiences for their customers. It includes features like registration, authentication, account recovery, and social login. It helps businesses to understand their customers better, increase customer engagement, and provide personalized customer experiences.
+
+In summary, while both products offer identity and access management, Workforce Identity Cloud is geared towards managing and securing internal employee identities, while Customer Identity Cloud is for managing and enhancing the security and experience of external customer identities.
