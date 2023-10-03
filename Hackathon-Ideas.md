@@ -285,3 +285,58 @@ tinygo_compile(
 ```
 
 Please note that this is a general idea of how you might go about this. The actual implementation might be different depending on the specifics of the tinygo compiler and your project.
+
+--------
+
+Creating an AWS Lambda function that gets triggered after a new user is created in Amazon Cognito and then creates a corresponding user in Okta can be done using the AWS SDK for Go and Okta SDK for Go. Below is a basic code example of how this might look:
+
+```golang
+package main
+
+import (
+    "context"
+    "fmt"
+    "github.com/aws/aws-lambda-go/events"
+    "github.com/aws/aws-lambda-go/lambda"
+    "github.com/okta/okta-sdk-golang/v2/okta"
+    "github.com/okta/okta-sdk-golang/v2/okta/query"
+)
+
+func handleRequest(ctx context.Context, event events.CognitoEventUserPoolsPostConfirmation) (events.CognitoEventUserPoolsPostConfirmation, error) {
+    client, err := okta.NewClient(context.Background(), okta.WithOrgUrl("https://{yourOktaDomain}"), okta.WithToken("yourApiToken"))
+    if err != nil {
+        fmt.Println(err)
+        return event, err
+    }
+
+    userProfile := &okta.UserProfile{}
+    userProfile["firstName"] = event.Request.UserAttributes["given_name"]
+    userProfile["lastName"] = event.Request.UserAttributes["family_name"]
+    userProfile["email"] = event.Request.UserAttributes["email"]
+    userProfile["login"] = event.Request.UserAttributes["email"]
+
+    qp := query.NewQueryParams(query.WithActivate(true))
+
+    _, _, err = client.User.CreateUser(ctx, *okta.NewUser(userProfile), qp)
+    if err != nil {
+        fmt.Println(err)
+        return event, err
+    }
+
+    fmt.Printf("User %s created\n", event.UserName)
+
+    return event, nil
+}
+
+func main() {
+    lambda.Start(handleRequest)
+}
+```
+
+Replace {yourOktaDomain} and yourApiToken with your Okta domain and API token respectively.
+
+This function gets triggered whenever a new user is confirmed in Cognito. It takes the user's first name, last name, and email, and creates a new user in Okta with those attributes.
+
+Remember to deploy this Lambda function and add it as a trigger in the Post Confirmation trigger in the AWS Cognito User Pool. Also, ensure your Lambda function has the necessary permissions to interact with Okta.
+
+Please note this is a basic example and does not include error handling or any kind of input validation. You would need to add those in a real-world application.
